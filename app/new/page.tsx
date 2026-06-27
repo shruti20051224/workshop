@@ -5,8 +5,10 @@ export default function Home() {
       hello, Next.js! new
     </h1>
     <p>
-      lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+git   lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
     </p>
   </div>
   );
 }
+
+
